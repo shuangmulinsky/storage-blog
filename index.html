@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="收纳研习社 - 专注分享家居收纳好物、收纳技巧与空间利用方案。帮你用最少的钱，打造最整洁的家。">
+<meta property="og:title" content="收纳研习社 - 让家变整洁的收纳好物指南">
+<meta property="og:description" content="专注分享家居收纳好物、收纳技巧与空间利用方案。">
+<meta property="og:type" content="website">
+<title>收纳研习社 - 让家变整洁的收纳好物指南</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 导航 -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">收纳研习社</a>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="category/kitchen.html">厨房收纳</a></li>
+      <li><a href="category/closet.html">衣柜收纳</a></li>
+      <li><a href="category/desk.html">书桌收纳</a></li>
+      <li><a href="category/bathroom.html">卫生间收纳</a></li>
+      <li><a href="about.html">关于</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>让家变整洁，没那么难</h1>
+  <p>精选实用收纳好物，分享真实整理技巧。每件推荐都经过实测，帮你避坑省钱。</p>
+  <div class="search-box">
+    <input type="text" placeholder="搜索收纳好物…" id="searchInput">
+    <button onclick="search()">搜索</button>
+  </div>
+</section>
+
+<div class="container">
+
+  <!-- 分类 -->
+  <h2 class="section-title">按空间探索</h2>
+  <div class="categories">
+    <a href="category/kitchen.html" class="cat-card">
+      <div class="cat-icon">🍳</div>
+      <div class="cat-name">厨房收纳</div>
+      <div class="cat-count">8 篇指南</div>
+    </a>
+    <a href="category/closet.html" class="cat-card">
+      <div class="cat-icon">👗</div>
+      <div class="cat-name">衣柜收纳</div>
+      <div class="cat-count">6 篇指南</div>
+    </a>
+    <a href="category/desk.html" class="cat-card">
+      <div class="cat-icon">💻</div>
+      <div class="cat-name">书桌收纳</div>
+      <div class="cat-count">6 篇指南</div>
+    </a>
+    <a href="category/bathroom.html" class="cat-card">
+      <div class="cat-icon">🛁</div>
+      <div class="cat-name">卫生间收纳</div>
+      <div class="cat-count">5 篇指南</div>
+    </a>
+    <a href="category/whole-house.html" class="cat-card">
+      <div class="cat-icon">🏠</div>
+      <div class="cat-name">全屋收纳</div>
+      <div class="cat-count">5 篇指南</div>
+    </a>
+  </div>
+
+  <!-- 最新文章 -->
+  <h2 class="section-title">最新推荐</h2>
+  <div class="articles-grid">
+
+    <article class="article-card">
+      <a href="articles/kitchen-counter-storage.html">
+        <div class="article-card-image">🍳</div>
+        <div class="article-card-body">
+          <div class="article-card-cat">厨房收纳</div>
+          <h3>厨房台面空无一物：10 款让台面变整洁的收纳神器</h3>
+          <p>每天做饭最烦的就是台面乱七八糟，这 10 款收纳好物能让你厨房台面焕然一新。</p>
+          <div class="article-card-meta"><span>2026-05-20</span><span>8 款有售</span></div>
+        </div>
+      </a>
+    </article>
+
+    <article class="article-card">
+      <a href="articles/closet-organizer-beginners.html">
+        <div class="article-card-image">👗</div>
+        <div class="article-card-body">
+          <div class="article-card-cat">衣柜收纳</div>
+          <h3>衣柜收纳入门：从"塞不下"到"还有空"的完整方案</h3>
+          <p>衣服堆成山却总觉得没衣服穿？问题不在你，在你的衣柜系统。</p>
+          <div class="article-card-meta"><span>2026-05-19</span><span>12 款有售</span></div>
+        </div>
+      </a>
+    </article>
+
+    <article class="article-card">
+      <a href="articles/desk-cable-management.html">
+        <div class="article-card-image">💻</div>
+        <div class="article-card-body">
+          <div class="article-card-cat">书桌收纳</div>
+          <h3>告别桌面"蜘蛛网"：书桌线缆收纳终极指南</h3>
+          <p>充电线、数据线、电源线缠成一团？10 块钱就能搞定的事，别忍了。</p>
+          <div class="article-card-meta"><span>2026-05-18</span><span>7 款有售</span></div>
+        </div>
+      </a>
+    </article>
+
+    <article class="article-card">
+      <a href="articles/bathroom-corner-storage.html">
+        <div class="article-card-image">🛁</div>
+        <div class="article-card-body">
+          <div class="article-card-cat">卫生间收纳</div>
+          <h3>卫生间太小？这 8 个"垂直空间"收纳法，空间翻倍</h3>
+          <p>3 平米的卫生间也能做到干湿分离+收纳齐全，关键在利用墙面。</p>
+          <div class="article-card-meta"><span>2026-05-17</span><span>8 款有售</span></div>
+        </div>
+      </a>
+    </article>
+
+    <article class="article-card">
+      <a href="articles/fridge-organization.html">
+        <div class="article-card-image">🧊</div>
+        <div class="article-card-body">
+          <div class="article-card-cat">厨房收纳</div>
+          <h3>冰箱收纳终极方案：食材不浪费，拿取一目了然</h3>
+          <p>还在把塑料袋直接塞冰箱？用好这 6 款冰箱收纳盒，食材保鲜多 3 天。</p>
+          <div class="article-card-meta"><span>2026-05-15</span><span>6 款有售</span></div>
+        </div>
+      </a>
+    </article>
+
+    <article class="article-card">
+      <a href="articles/under-bed-storage.html">
+        <div class="article-card-image">🛏️</div>
+        <div class="article-card-body">
+          <div class="article-card-cat">全屋收纳</div>
+          <h3>床底别再堆灰了！床底收纳完整攻略</h3>
+          <p>一张 1.8 米床的底部空间等于一个双门衣柜，不用就是浪费。</p>
+          <div class="article-card-meta"><span>2026-05-14</span><span>5 款有售</span></div>
+        </div>
+      </a>
+    </article>
+
+  </div>
+</div>
+
+<!-- 底部 -->
+<footer class="footer">
+  <ul class="footer-links">
+    <li><a href="about.html">关于本站</a></li>
+    <li><a href="disclosure.html">联盟披露</a></li>
+    <li><a href="contact.html">联系我们</a></li>
+  </ul>
+  <p>© 2026 收纳研习社 — 部分链接为 affiliate 链接，购买本站可能获得佣金，不影响你的价格。</p>
+</footer>
+
+<script>
+function search() {
+  var q = document.getElementById('searchInput').value.trim();
+  if (q) alert('搜索功能开发中，请先浏览分类文章～ 你搜的是：' + q);
+}
+document.getElementById('searchInput').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') search();
+});
+</script>
+
+</body>
+</html>
